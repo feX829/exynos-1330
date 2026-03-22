@@ -1,2 +1,2 @@
 # exynos-1330
-i
+custom kernel sm-a146m
